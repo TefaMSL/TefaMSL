@@ -1,16 +1,16 @@
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,100:0F766E&height=210&section=header&text=Mohamed%20Sayid%20Lotfy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Infrastructure%20%26%20Security%20Engineer%20(CCNA)%20%7C%20Web%20Developer&descAlignY=62&descSize=17" alt="Header Banner"/>
 
-<a href="https://tefamsl.github.io/Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Mohamed+Sayid+Lotfy+%F0%9F%91%8B;Infrastructure+%26+Security+Engineer+(CCNA);FortiGate+%E2%80%A2+pfSense+%E2%80%A2+Sophos+%E2%80%A2+Cisco;Python+(Netmiko)+%26+Ansible+Network+Automation;Full-Stack+Web+Developer+%26+IT+Consultant" alt="Typing SVG" />
-</a>
+  <a href="https://tefamsl.github.io/Portfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=FortiGate+%E2%80%A2+pfSense+%E2%80%A2+Sophos+%E2%80%A2+Cisco+IOS;Windows+Server+%E2%80%A2+Hyper-V+%E2%80%A2+VMware+%E2%80%A2+Proxmox;Python+(Netmiko)+%26+Ansible+Network+Automation;Responsive+Business+Websites+%26+Cloudflare+Deployment" alt="Typing SVG" />
+  </a>
 
-<p>
-  <a href="https://tefamsl.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/mohamedelsayid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:mohamed-sayid@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Cisco%20CCNA-CSCO15040282-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA"/>
-</p>
-
+  <p>
+    <a href="https://tefamsl.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF" alt="Portfolio"/></a>
+    <a href="https://www.linkedin.com/in/mohamedelsayid"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+    <a href="mailto:mohamed-sayid@outlook.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=0078D4" alt="Email"/></a>
+    <img src="https://img.shields.io/badge/CCNA-CSCO15040282-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" alt="CCNA"/>
+  </p>
 </div>
 
 ---
@@ -24,45 +24,28 @@
 
 ---
 
-### 🛡️ Networking, Firewalls & Security
+### 🛠️ Tech Stack & Infrastructure
+
+<div align="center">
 
 <p>
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco"/>
-  <img src="https://img.shields.io/badge/Fortinet%20FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet"/>
-  <img src="https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white" alt="pfSense"/>
-  <img src="https://img.shields.io/badge/Sophos-005BC8?style=for-the-badge&logo=sophos&logoColor=white" alt="Sophos"/>
-  <img src="https://img.shields.io/badge/OpenVPN-EA7E20?style=for-the-badge&logo=openvpn&logoColor=white" alt="OpenVPN"/>
-  <img src="https://img.shields.io/badge/Wazuh%20SIEM-00A9E5?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="Wazuh"/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,python,ansible,powershell,bash,docker,grafana,azure,cloudflare,git,html,css,js&theme=dark&perline=7" alt="Tech Icons" />
+  </a>
 </p>
-
-### 🖥️ Systems, Virtualization & Cloud
 
 <p>
-  <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server"/>
-  <img src="https://img.shields.io/badge/Active%20Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Active Directory"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/VMware%20ESXi-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware"/>
-  <img src="https://img.shields.io/badge/Hyper--V-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Hyper-V"/>
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox"/>
-  <img src="https://img.shields.io/badge/Veeam%20DR-00B336?style=for-the-badge&logo=veeam&logoColor=white" alt="Veeam"/>
-  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
+  <img src="https://img.shields.io/badge/Cisco-0D1117?style=flat-square&logo=cisco&logoColor=1BA0D7" alt="Cisco"/>
+  <img src="https://img.shields.io/badge/Fortinet%20FortiGate-0D1117?style=flat-square&logo=fortinet&logoColor=EE3124" alt="Fortinet"/>
+  <img src="https://img.shields.io/badge/pfSense-0D1117?style=flat-square&logo=pfsense&logoColor=FFFFFF" alt="pfSense"/>
+  <img src="https://img.shields.io/badge/OpenVPN-0D1117?style=flat-square&logo=openvpn&logoColor=EA7E20" alt="OpenVPN"/>
+  <img src="https://img.shields.io/badge/VMware%20ESXi-0D1117?style=flat-square&logo=vmware&logoColor=607078" alt="VMware"/>
+  <img src="https://img.shields.io/badge/Proxmox-0D1117?style=flat-square&logo=proxmox&logoColor=E57000" alt="Proxmox"/>
+  <img src="https://img.shields.io/badge/Veeam%20DR-0D1117?style=flat-square&logo=veeam&logoColor=00B336" alt="Veeam"/>
+  <img src="https://img.shields.io/badge/Elastic%20Stack-0D1117?style=flat-square&logo=elastic&logoColor=00BFB3" alt="Elastic Stack"/>
 </p>
 
-### ⚙️ Automation, Monitoring & Web Dev
-
-<p>
-  <img src="https://img.shields.io/badge/Python%20(Netmiko)-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible"/>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
-  <img src="https://img.shields.io/badge/Elastic%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="Elastic Stack"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
+</div>
 
 ---
 
@@ -77,9 +60,10 @@
 
 ---
 
-### 📊 GitHub Activity
+### 📈 Contribution Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TefaMSL&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TefaMSL&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TefaMSL&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:0B132B&height=100&section=footer" alt="Footer Wave"/>
