@@ -1,16 +1,18 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,100:0F766E&height=210&section=header&text=Mohamed%20Sayid%20Lotfy&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Infrastructure%20%26%20Security%20Engineer%20(CCNA)%20%7C%20Web%20Developer&descAlignY=62&descSize=17" alt="Header Banner"/>
 
-  <a href="https://tefamsl.github.io/Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=FortiGate+%E2%80%A2+pfSense+%E2%80%A2+Sophos+%E2%80%A2+Cisco+IOS;Windows+Server+%E2%80%A2+Hyper-V+%E2%80%A2+VMware+%E2%80%A2+Proxmox;Python+(Netmiko)+%26+Ansible+Network+Automation;Responsive+Business+Websites+%26+Cloudflare+Deployment" alt="Typing SVG" />
-  </a>
+# Mohamed Sayid Lotfy
 
-  <p>
-    <a href="https://tefamsl.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF" alt="Portfolio"/></a>
-    <a href="https://www.linkedin.com/in/mohamedelsayid"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
-    <a href="mailto:mohamed-sayid@outlook.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=microsoftoutlook&logoColor=0078D4" alt="Email"/></a>
-    <img src="https://img.shields.io/badge/CCNA-CSCO15040282-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" alt="CCNA"/>
-  </p>
+<a href="https://tefamsl.github.io/Portfolio/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=720&lines=Infrastructure+%26+Security+Engineer+(CCNA);FortiGate+%E2%80%A2+pfSense+%E2%80%A2+Sophos+%E2%80%A2+Cisco+IOS;Windows+Server+%E2%80%A2+Hyper-V+%E2%80%A2+VMware+%E2%80%A2+Proxmox;Python+(Netmiko)+%26+Ansible+Network+Automation;Responsive+Business+Websites+%26+Cloudflare+Deployment" alt="Typing SVG" />
+</a>
+
+<p>
+  <a href="https://tefamsl.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mohamedelsayid"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=devdotto&logoColor=0A66C2" alt="LinkedIn"/></a>
+  <a href="mailto:mohamed-sayid@outlook.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=maildotru&logoColor=2DD4BF" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/CCNA-CSCO15040282-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" alt="CCNA"/>
+</p>
+
 </div>
 
 ---
@@ -65,5 +67,3 @@
 <div align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TefaMSL&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:0B132B&height=100&section=footer" alt="Footer Wave"/>
