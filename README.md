@@ -10,7 +10,7 @@
   <a href="https://tefamsl.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=2DD4BF" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/mohamedelsayid"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=devdotto&logoColor=0A66C2" alt="LinkedIn"/></a>
   <a href="mailto:mohamed-sayid@outlook.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=maildotru&logoColor=2DD4BF" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/CCNA-CSCO15040282-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" alt="CCNA"/>
+  <a href="https://www.linkedin.com/in/mohamedelsayid/details/certifications/"><img src="https://img.shields.io/badge/CCNA-CSCO15040282-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" alt="CCNA"/></a>
 </p>
 
 </div>
@@ -31,7 +31,7 @@
 <div align="center">
 
 <p>
-  <a href="https://skillicons.dev">
+  <a href="https://tefamsl.github.io/Portfolio/">
     <img src="https://skillicons.dev/icons?i=linux,python,ansible,powershell,bash,docker,grafana,azure,cloudflare,git,html,css,js&theme=dark&perline=7" alt="Tech Icons" />
   </a>
 </p>
