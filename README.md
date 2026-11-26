@@ -32,7 +32,7 @@
 
 <p>
   <a href="https://tefamsl.github.io/Portfolio/">
-    <img src="https://skillicons.dev/icons?i=linux,python,ansible,powershell,bash,docker,grafana,azure,cloudflare,git,html,css,js&theme=dark&perline=7" alt="Tech Icons" />
+    <img src="https://skillicons.dev/icons?i=windows,linux,python,ansible,powershell,bash,docker,grafana,azure,cloudflare,git,html,css,js&theme=dark&perline=7" alt="Tech Icons" />
   </a>
 </p>
 
