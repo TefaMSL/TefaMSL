@@ -66,7 +66,7 @@
 
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com/?user=TefaMSL&theme=tokyonight&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TefaMSL&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TefaMSL&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&theme=tokyonight&hide_border=true&v=2" alt="Top Languages" />
 </div>
 
 ---
