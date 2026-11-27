@@ -62,8 +62,6 @@
 
 ---
 
-### 📈 Contribution Activity
-
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TefaMSL&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
+  <strong>Open to Freelance & Remote IT Consulting</strong> — Firewall/VPN Setup · Network Architecture · Windows Server &amp; Virtualization · Business Websites
 </div>
