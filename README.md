@@ -62,6 +62,14 @@
 
 ---
 
+### 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=TefaMSL&theme=tokyonight&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub Streak" />
+</div>
+
+---
+
 <div align="center">
   <strong>Open to Freelance & Remote IT Consulting</strong> — Firewall/VPN Setup · Network Architecture · Windows Server &amp; Virtualization · Business Websites
 </div>
