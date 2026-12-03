@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="165" viewBox="0 0 360 165" fill="none" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <style>
+    .title { font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .lang-name { font: 500 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c0caf5; }
+    .lang-pct { font: 400 11.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+  </style>
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="0" y="0" width="312" height="9" rx="4.5" ry="4.5"/>
+    </clipPath>
+  </defs>
+  <rect x="0" y="0" width="360" height="165" rx="6" fill="#1a1b27"/>
+  <text x="24" y="32" class="title">Most Used Languages</text>
+  <g transform="translate(24, 48)" clip-path="url(#bar-clip)">
+    <rect x="0.00" y="0" width="146.69" height="9" fill="#f1e05a"/><rect x="146.69" y="0" width="79.05" height="9" fill="#e34c26"/><rect x="225.74" y="0" width="58.23" height="9" fill="#663399"/><rect x="283.97" y="0" width="8.87" height="9" fill="#012456"/><rect x="292.84" y="0" width="8.69" height="9" fill="#89e051"/><rect x="301.53" y="0" width="8.13" height="9" fill="#3572A5"/><rect x="309.66" y="0" width="2.34" height="9" fill="#384d54"/>
+  </g>
+  <g transform="translate(24, 78)"><circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/><text x="16" y="0" class="lang-name">JavaScript <tspan class="lang-pct">47.0%</tspan></text></g><g transform="translate(192, 78)"><circle cx="5" cy="-4" r="4.5" fill="#e34c26"/><text x="16" y="0" class="lang-name">HTML <tspan class="lang-pct">25.3%</tspan></text></g><g transform="translate(24, 99)"><circle cx="5" cy="-4" r="4.5" fill="#663399"/><text x="16" y="0" class="lang-name">CSS <tspan class="lang-pct">18.7%</tspan></text></g><g transform="translate(192, 99)"><circle cx="5" cy="-4" r="4.5" fill="#012456"/><text x="16" y="0" class="lang-name">PowerShell <tspan class="lang-pct">2.8%</tspan></text></g><g transform="translate(24, 120)"><circle cx="5" cy="-4" r="4.5" fill="#89e051"/><text x="16" y="0" class="lang-name">Shell <tspan class="lang-pct">2.8%</tspan></text></g><g transform="translate(192, 120)"><circle cx="5" cy="-4" r="4.5" fill="#3572A5"/><text x="16" y="0" class="lang-name">Python <tspan class="lang-pct">2.6%</tspan></text></g><g transform="translate(24, 141)"><circle cx="5" cy="-4" r="4.5" fill="#384d54"/><text x="16" y="0" class="lang-name">Dockerfile <tspan class="lang-pct">0.8%</tspan></text></g>
+</svg>
