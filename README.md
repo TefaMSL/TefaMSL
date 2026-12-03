@@ -62,6 +62,16 @@
 
 ---
 
+### 📂 Featured Public Repositories & Live Demos
+
+| Repository | Stack | Live Demo |
+| :--- | :--- | :--- |
+| [**infra-devops-toolkit**](https://github.com/TefaMSL/infra-devops-toolkit) | Python (Netmiko), Bash, PowerShell, Docker (Prometheus/Grafana/Syslog) | Infrastructure & Security Automation |
+| [**naseej-admin-demo**](https://github.com/TefaMSL/naseej-admin-demo) | React 19, Vite 8, Arabic RTL SaaS ERP & Admin Dashboard | [naseejadmin.vercel.app](https://naseejadmin.vercel.app/) |
+| [**business-web-templates**](https://github.com/TefaMSL/business-web-templates) | Multi-Page Zero-Dependency HTML5/CSS3/JS (Bilingual AR/EN + Clinic) | [Live Showcase](https://tefamsl.github.io/business-web-templates/) |
+
+---
+
 ### 📈 Contribution Activity & Languages
 
 <div align="center">
