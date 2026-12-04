@@ -62,11 +62,15 @@
 
 ---
 
-### 📂 Featured Public Repositories & Live Demos
+### 📂 Featured Public Repositories & DevOps Labs
 
-| Repository | Stack | Live Demo |
+| Repository | Focus & Tech Stack | Link / Demo |
 | :--- | :--- | :--- |
-| [**infra-devops-toolkit**](https://github.com/TefaMSL/infra-devops-toolkit) | Python (Netmiko), Bash, PowerShell, Docker (Prometheus/Grafana/Syslog) | Infrastructure & Security Automation |
+| [**infra-devops-toolkit**](https://github.com/TefaMSL/infra-devops-toolkit) | Cisco Python Backups · Linux Hardening Bash · AD/Hyper-V PowerShell · Docker Monitoring | Production Toolkit |
+| [**devops-homelab-iac**](https://github.com/TefaMSL/devops-homelab-iac) | Terraform (HCL) for Proxmox VE & Azure · Ansible Roles · GitHub Actions CI | IaC Lab |
+| [**soc-wazuh-docker-lab**](https://github.com/TefaMSL/soc-wazuh-docker-lab) | Custom Wazuh XML Rules · Suricata IDS · Python Alert Responder · Attack Simulation | SOC / SIEM Lab |
+| [**ci-cd-docker-k8s-lab**](https://github.com/TefaMSL/ci-cd-docker-k8s-lab) | Python API + Unittest · Multi-Stage Docker · Trivy Security Scan · Kubernetes (HPA/NetPol) | DevSecOps Lab |
+| [**network-automation-labs**](https://github.com/TefaMSL/network-automation-labs) | NetDevOps: OSPF/BGP Health · VLAN Provisioning · CIS ACL Audit (Python & Ansible) | NetDevOps Lab |
 | [**naseej-admin-demo**](https://github.com/TefaMSL/naseej-admin-demo) | React 19, Vite 8, Arabic RTL SaaS ERP & Admin Dashboard | [naseejadmin.vercel.app](https://naseejadmin.vercel.app/) |
 | [**business-web-templates**](https://github.com/TefaMSL/business-web-templates) | Multi-Page Zero-Dependency HTML5/CSS3/JS (Bilingual AR/EN + Clinic) | [Live Showcase](https://tefamsl.github.io/business-web-templates/) |
 
