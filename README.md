@@ -71,6 +71,8 @@
 | [**ansible-enterprise-automation**](https://github.com/TefaMSL/ansible-enterprise-automation) | Python Dynamic Inventory & Preflight CLI · Bash Vault Audits · Linux/Windows Ansible Playbooks | Hybrid Automation |
 | [**devops-homelab-iac**](https://github.com/TefaMSL/devops-homelab-iac) | Terraform (HCL) for Proxmox VE, Azure & Cloudflare Zero Trust · Ansible Roles | Homelab IaC |
 | [**soc-wazuh-docker-lab**](https://github.com/TefaMSL/soc-wazuh-docker-lab) | Custom Wazuh XML Rules (Cisco/Sysmon/PowerShell) · Python Alert Responder · Simulator | SOC / SIEM Lab |
+| [**blue-team-security-auditor**](https://github.com/TefaMSL/blue-team-security-auditor) | TLS/Header Auditor · Log IOC Hunter (Python) · AD Attack-Path Audit (PS) · Linux CIS (Bash) | Blue-Team SecOps |
+| [**incident-response-playbooks**](https://github.com/TefaMSL/incident-response-playbooks) | NIST 800-61 IR Playbooks · Windows/Linux DFIR Triage Collectors · Sigma/YARA · Timeline Merger | DFIR & IR |
 | [**ci-cd-docker-k8s-lab**](https://github.com/TefaMSL/ci-cd-docker-k8s-lab) | Python API + Unittest · Multi-Stage Docker · Trivy Scan · Kubernetes & Helm Chart | DevSecOps Lab |
 | [**network-automation-labs**](https://github.com/TefaMSL/network-automation-labs) | NetDevOps: OSPF/BGP Health · VLANs · CIS ACL Audit · FortiGate/pfSense Backup | NetDevOps Lab |
 | [**devops-homelab-log**](https://github.com/TefaMSL/devops-homelab-log) | Daily Infrastructure, Networking, Windows AD, Linux & Security Runbooks | Engineering Log |
