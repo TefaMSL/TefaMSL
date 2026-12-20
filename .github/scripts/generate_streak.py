@@ -172,10 +172,15 @@ def render_svg(stats: dict) -> str:
   <text x="82.5" y="122" class="lbl">Total Contributions</text>
   <text x="82.5" y="146" class="sub">{stats['total_range']}</text>
 
-  <!-- Center: Current Streak Ring + Top Cutout + Flame -->
-  <circle cx="247.5" cy="76" r="40" stroke="#2DD4BF" stroke-width="5" fill="none"/>
-  <circle cx="247.5" cy="36" r="15" fill="#1a1b27"/>
-  <g transform="translate(235.5, 22)">
+  <!-- Center: Current Streak Ring (masked gap at top) + Flame -->
+  <defs>
+    <mask id="ringGap">
+      <rect x="0" y="0" width="495" height="195" fill="white"/>
+      <circle cx="247.5" cy="34" r="17" fill="black"/>
+    </mask>
+  </defs>
+  <circle cx="247.5" cy="76" r="40" stroke="#2DD4BF" stroke-width="5" fill="none" mask="url(#ringGap)"/>
+  <g transform="translate(233.5, 18) scale(1.17)">
     <path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"
           fill="#2DD4BF"/>
   </g>

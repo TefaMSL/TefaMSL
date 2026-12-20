@@ -84,7 +84,7 @@
 ### 📈 Contribution Activity & Languages
 
 <div align="center">
-  <img height="165" src="./assets/streak.svg" alt="GitHub Streak" />
+  <img height="165" src="./assets/streak.svg?v=3" alt="GitHub Streak" />
   <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 
