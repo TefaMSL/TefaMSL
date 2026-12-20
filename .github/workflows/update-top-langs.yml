@@ -1,8 +1,8 @@
-name: Update Top Languages SVG
+name: Update Profile Stats SVGs
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,18 +18,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate Top Languages SVG
+      - name: Generate Top Languages & Streak SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: TefaMSL
-        run: python3 .github/scripts/generate_top_langs.py
+        run: |
+          python3 .github/scripts/generate_top_langs.py
+          python3 .github/scripts/generate_streak.py
 
-      - name: Commit updated SVG
+      - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/top-langs.svg
+          git add assets/top-langs.svg assets/streak.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update top languages SVG"
+            git commit -m "chore: update profile stats SVGs"
             git push
           fi

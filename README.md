@@ -84,7 +84,7 @@
 ### 📈 Contribution Activity & Languages
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com/?user=TefaMSL&theme=tokyonight&hide_border=true&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub Streak" />
+  <img height="165" src="./assets/streak.svg" alt="GitHub Streak" />
   <img height="165" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 

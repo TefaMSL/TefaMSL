@@ -1,0 +1,204 @@
+#!/usr/bin/env python3
+"""Generate a Tokyo Night GitHub Streak SVG card directly from the GitHub GraphQL API."""
+
+from __future__ import annotations
+
+import json
+import os
+import sys
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+USERNAME = os.environ.get("GH_USERNAME", "TefaMSL")
+TOKEN = os.environ.get("GITHUB_TOKEN", "")
+OUT_PATH = Path(os.environ.get("STREAK_OUT_PATH", "assets/streak.svg"))
+
+
+def graphql(query: str, variables: dict) -> dict:
+    if not TOKEN:
+        raise RuntimeError("GITHUB_TOKEN is required for GitHub GraphQL API.")
+    payload = json.dumps({"query": query, "variables": variables}).encode("utf-8")
+    req = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=payload,
+        headers={
+            "Authorization": f"Bearer {TOKEN}",
+            "Content-Type": "application/json",
+            "User-Agent": "streak-svg-generator",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+    if "errors" in data:
+        raise RuntimeError(f"GraphQL error: {data['errors']}")
+    return data["data"]
+
+
+def fetch_daily_contributions() -> dict[date, int]:
+    meta = graphql(
+        "query($u: String!) { user(login: $u) { createdAt } }",
+        {"u": USERNAME},
+    )
+    created_year = int(meta["user"]["createdAt"][:4])
+    now_utc = datetime.now(timezone.utc)
+    current_year = now_utc.year
+
+    days: dict[date, int] = {}
+    q = """
+    query($u: String!, $from: DateTime!, $to: DateTime!) {
+      user(login: $u) {
+        contributionsCollection(from: $from, to: $to) {
+          contributionCalendar {
+            weeks {
+              contributionDays {
+                date
+                contributionCount
+              }
+            }
+          }
+        }
+      }
+    }
+    """
+    for yr in range(created_year, current_year + 1):
+        start = f"{yr}-01-01T00:00:00Z"
+        end = now_utc.strftime("%Y-%m-%dT23:59:59Z") if yr == current_year else f"{yr}-12-31T23:59:59Z"
+        res = graphql(q, {"u": USERNAME, "from": start, "to": end})
+        weeks = res["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+        for w in weeks:
+            for d in w["contributionDays"]:
+                dt = date.fromisoformat(d["date"])
+                days[dt] = max(days.get(dt, 0), int(d["contributionCount"]))
+    return days
+
+
+def fmt_date(d: date, show_year: bool = False) -> str:
+    month = d.strftime("%b")
+    return f"{month} {d.day}, {d.year}" if show_year else f"{month} {d.day}"
+
+
+def fmt_range(start: date | None, end: date | None) -> str:
+    if not start or not end:
+        return "No activity"
+    if start == end:
+        return fmt_date(start)
+    same_year = start.year == end.year == datetime.now(timezone.utc).year
+    return f"{fmt_date(start, not same_year)} - {fmt_date(end, not same_year)}"
+
+
+def compute_stats(days: dict[date, int]) -> dict:
+    if not days:
+        today = datetime.now(timezone.utc).date()
+        return {
+            "total": 0,
+            "total_range": f"{fmt_date(today, True)} - Present",
+            "current": 0,
+            "current_range": fmt_date(today),
+            "longest": 0,
+            "longest_range": fmt_date(today),
+        }
+
+    sorted_dates = sorted(days.keys())
+    total = sum(days.values())
+    active_dates = [d for d in sorted_dates if days[d] > 0]
+    first_active = active_dates[0] if active_dates else sorted_dates[0]
+    total_range = f"{fmt_date(first_active, True)} - Present"
+
+    # Longest streak
+    best_len = 0
+    best_start = best_end = None
+    run_len = 0
+    run_start = prev_d = None
+    for d in sorted_dates:
+        if days[d] > 0:
+            if prev_d and d == prev_d + timedelta(days=1):
+                run_len += 1
+            else:
+                run_len = 1
+                run_start = d
+            if run_len >= best_len:
+                best_len = run_len
+                best_start, best_end = run_start, d
+            prev_d = d
+        else:
+            run_len = 0
+            prev_d = None
+
+    # Current streak (anchored at today or yesterday if today has 0 yet)
+    today = datetime.now(timezone.utc).date()
+    anchor = today if days.get(today, 0) > 0 else (today - timedelta(days=1))
+    cur_len = 0
+    cur_start = cur_end = None
+    cursor = anchor
+    while days.get(cursor, 0) > 0:
+        cur_len += 1
+        cur_start = cursor
+        if cur_end is None:
+            cur_end = cursor
+        cursor -= timedelta(days=1)
+
+    return {
+        "total": total,
+        "total_range": total_range,
+        "current": cur_len,
+        "current_range": fmt_range(cur_start, cur_end) if cur_len > 0 else fmt_date(today),
+        "longest": best_len,
+        "longest_range": fmt_range(best_start, best_end),
+    }
+
+
+def render_svg(stats: dict) -> str:
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Streak">
+  <title>GitHub Streak Stats</title>
+  <style>
+    .num {{ font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; text-anchor: middle; }}
+    .num-cur {{ font: 700 28px 'Segoe UI', Ubuntu, Sans-Serif; fill: #bf91f3; text-anchor: middle; }}
+    .lbl {{ font: 500 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; text-anchor: middle; }}
+    .lbl-cur {{ font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #2DD4BF; text-anchor: middle; }}
+    .sub {{ font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; text-anchor: middle; }}
+  </style>
+
+  <!-- Card background (Tokyo Night, borderless) -->
+  <rect x="0" y="0" width="495" height="195" rx="6" fill="#1a1b27"/>
+
+  <!-- Column dividers -->
+  <line x1="165" y1="28" x2="165" y2="167" stroke="#30364c" stroke-width="1"/>
+  <line x1="330" y1="28" x2="330" y2="167" stroke="#30364c" stroke-width="1"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="82.5" y="88" class="num">{stats['total']:,}</text>
+  <text x="82.5" y="122" class="lbl">Total Contributions</text>
+  <text x="82.5" y="146" class="sub">{stats['total_range']}</text>
+
+  <!-- Center: Current Streak Ring + Flame -->
+  <circle cx="247.5" cy="76" r="40" stroke="#2DD4BF" stroke-width="5" fill="none"
+          stroke-dasharray="224 28" stroke-dashoffset="167" stroke-linecap="round"/>
+  <g transform="translate(235.5, 22)">
+    <path d="M12 2c.6 3.2-1.8 5.2-1.8 7.5 0 1.4 1 2.5 2.3 2.5 1.7 0 2.8-1.6 2.5-3.8 2.4 1.8 4 4.7 4 7.6 0 4-3.1 7.2-7 7.2s-7-3.2-7-7.2c0-4.4 3.4-7.9 7-13.8z"
+          fill="#2DD4BF" transform="scale(0.85) translate(2, 0)"/>
+  </g>
+  <text x="247.5" y="86" class="num-cur">{stats['current']}</text>
+  <text x="247.5" y="144" class="lbl-cur">Current Streak</text>
+  <text x="247.5" y="166" class="sub">{stats['current_range']}</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="412.5" y="88" class="num">{stats['longest']}</text>
+  <text x="412.5" y="122" class="lbl">Longest Streak</text>
+  <text x="412.5" y="146" class="sub">{stats['longest_range']}</text>
+</svg>
+"""
+
+
+def main() -> int:
+    days = fetch_daily_contributions()
+    stats = compute_stats(days)
+    OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUT_PATH.write_text(render_svg(stats), encoding="utf-8")
+    print(f"Wrote {OUT_PATH}: total={stats['total']} current={stats['current']} ({stats['current_range']}) longest={stats['longest']} ({stats['longest_range']})")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
