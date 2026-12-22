@@ -37,17 +37,18 @@ Infrastructure and security engineer with 5+ years of production experience acro
 
 ---
 
-### Selected Repositories
+### Selected Projects & Repositories
 
-#### Security, SOC & Incident Response
+#### Live Products, SaaS & Web
 
-| Repository | Scope | Build |
+| Project | Scope | Live |
 | :--- | :--- | :---: |
-| [**blue-team-security-auditor**](https://github.com/TefaMSL/blue-team-security-auditor) | Python TLS/header checker, log IOC hunter, OpenSSH/Docker/K8s linters, AD PowerShell baseline, and Linux CIS audit | [![CI](https://github.com/TefaMSL/blue-team-security-auditor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/TefaMSL/blue-team-security-auditor/actions) |
-| [**incident-response-playbooks**](https://github.com/TefaMSL/incident-response-playbooks) | NIST SP 800-61 playbooks, Windows/Linux live DFIR triage collectors, Sigma/YARA rules, and forensic timeline merger | [![CI](https://github.com/TefaMSL/incident-response-playbooks/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/TefaMSL/incident-response-playbooks/actions) |
-| [**soc-wazuh-docker-lab**](https://github.com/TefaMSL/soc-wazuh-docker-lab) | Custom Wazuh XML detection rules (Cisco, Sysmon, PowerShell), Python alert responder, and log simulator | [![CI](https://github.com/TefaMSL/soc-wazuh-docker-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/TefaMSL/soc-wazuh-docker-lab/actions) |
+| [**claramed**](https://github.com/TefaMSL/claramed) | Multi-tenant clinical practice management SaaS with live scheduling, forecast analytics, and printable Rx on Cloudflare Workers + D1 | [claramed.msayid47.workers.dev](https://claramed.msayid47.workers.dev) |
+| [**VIION Group**](https://viion-group.msayid47.workers.dev) | Bilingual (EN/AR) healthcare IT operations portal and engineering dashboard with severity-based SLA tracking on Cloudflare Workers | [viion-group.msayid47.workers.dev](https://viion-group.msayid47.workers.dev) |
+| [**naseej-admin-demo**](https://github.com/TefaMSL/naseej-admin-demo) | Arabic RTL SaaS ERP and operations dashboard for multi-branch inventory and orders built with React 19 and Vite 8 | [naseejadmin.vercel.app](https://naseejadmin.vercel.app/) |
+| [**business-web-templates**](https://github.com/TefaMSL/business-web-templates) | Zero-dependency multi-page HTML5/CSS3 templates (bilingual AR/EN corporate site and healthcare clinic portal) | [Live Showcase](https://tefamsl.github.io/business-web-templates/) |
 
-#### Infrastructure, Cloud & Automation
+#### Infrastructure, DevOps & Cloud Automation
 
 | Repository | Scope | Build |
 | :--- | :--- | :---: |
@@ -59,12 +60,13 @@ Infrastructure and security engineer with 5+ years of production experience acro
 | [**network-automation-labs**](https://github.com/TefaMSL/network-automation-labs) | NetDevOps scripts for OSPF/BGP checks, VLAN provisioning, CIS ACL auditing, and FortiGate/pfSense backups | [![CI](https://github.com/TefaMSL/network-automation-labs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/TefaMSL/network-automation-labs/actions) |
 | [**devops-homelab-log**](https://github.com/TefaMSL/devops-homelab-log) | Operational runbooks and troubleshooting notes across Cisco IOS, Linux, Active Directory, Docker, Kubernetes, and SecOps | `35+ runbooks` |
 
-#### Web & SaaS
+#### Security, SOC & Incident Response
 
-| Repository | Scope | Live |
+| Repository | Scope | Build |
 | :--- | :--- | :---: |
-| [**naseej-admin-demo**](https://github.com/TefaMSL/naseej-admin-demo) | Arabic RTL SaaS ERP and operations dashboard built with React 19 and Vite 8 | [naseejadmin.vercel.app](https://naseejadmin.vercel.app/) |
-| [**business-web-templates**](https://github.com/TefaMSL/business-web-templates) | Zero-dependency multi-page HTML5/CSS3 templates (bilingual AR/EN corporate site and healthcare clinic) | [Live Showcase](https://tefamsl.github.io/business-web-templates/) |
+| [**blue-team-security-auditor**](https://github.com/TefaMSL/blue-team-security-auditor) | Python TLS/header checker, log IOC hunter, OpenSSH/Docker/K8s linters, AD PowerShell baseline, and Linux CIS audit | [![CI](https://github.com/TefaMSL/blue-team-security-auditor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/TefaMSL/blue-team-security-auditor/actions) |
+| [**incident-response-playbooks**](https://github.com/TefaMSL/incident-response-playbooks) | NIST SP 800-61 playbooks, Windows/Linux live DFIR triage collectors, Sigma/YARA rules, and forensic timeline merger | [![CI](https://github.com/TefaMSL/incident-response-playbooks/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/TefaMSL/incident-response-playbooks/actions) |
+| [**soc-wazuh-docker-lab**](https://github.com/TefaMSL/soc-wazuh-docker-lab) | Custom Wazuh XML detection rules (Cisco, Sysmon, PowerShell), Python alert responder, and log simulator | [![CI](https://github.com/TefaMSL/soc-wazuh-docker-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/TefaMSL/soc-wazuh-docker-lab/actions) |
 
 ---
 
