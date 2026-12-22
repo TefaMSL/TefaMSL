@@ -1,10 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="304" viewBox="0 0 896 304" fill="none" role="img" aria-label="14-VM Homelab Network and Virtualization Architecture">
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="308" viewBox="0 0 896 308" fill="none" role="img" aria-label="14-VM Homelab Network and Virtualization Architecture">
   <title>14-VM Homelab Architecture Blueprint</title>
   <defs>
-    <marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 7 4 L 0 7 z" fill="#8B949E"/>
+    <linearGradient id="bpBg" x1="0" y1="0" x2="896" y2="308" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#101B2E"/>
+    </linearGradient>
+    <radialGradient id="bpWash" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrSky" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 7 4 L 0 7 z" fill="#38BDF8"/>
     </marker>
-    <marker id="arrAccent" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <marker id="arrTeal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M 0 1 L 7 4 L 0 7 z" fill="#2DD4BF"/>
     </marker>
   </defs>
@@ -19,98 +27,100 @@
       stroke-dasharray: 5 13;
       animation: packetFlow 2.2s linear infinite;
     }
-    .flowMuted {
-      stroke-dasharray: 4 14;
-      animation: packetFlow 2.8s linear infinite;
+    .flowSky {
+      stroke-dasharray: 5 13;
+      animation: packetFlow 2.6s linear infinite;
     }
   </style>
 
-  <!-- Outer Frame -->
-  <rect x="0.5" y="0.5" width="895" height="303" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <!-- Outer Midnight-Slate Frame -->
+  <rect x="0.5" y="0.5" width="895" height="307" rx="10" fill="url(#bpBg)" stroke="#243452"/>
+  <rect x="1" y="39" width="894" height="230" fill="url(#bpWash)"/>
 
   <!-- Top Bar -->
-  <path d="M 8 1 H 888 Q 895 1 895 8 V 38 H 1 V 8 Q 1 1 8 1 Z" fill="#161B22"/>
-  <line x1="1" y1="38" x2="895" y2="38" stroke="#21262D" stroke-width="1"/>
-  <text x="24" y="23.5" class="mono" font-size="11" font-weight="600" letter-spacing="0.6" fill="#F0F6FC">HOMELAB TOPOLOGY</text>
-  <text x="872" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#8B949E">14 VMs · 802.1Q VLAN Segmentation · Dual Hypervisor · Zero-Trust Ingress</text>
+  <path d="M 10 1 H 886 Q 895 1 895 10 V 39 H 1 V 10 Q 1 1 10 1 Z" fill="#131E33"/>
+  <line x1="1" y1="39" x2="895" y2="39" stroke="#22324F" stroke-width="1"/>
+  <circle cx="24" cy="20" r="3.2" fill="#2DD4BF"/>
+  <text x="36" y="24" class="mono" font-size="11" font-weight="600" letter-spacing="0.6" fill="#F8FAFC">HOMELAB TOPOLOGY</text>
+  <text x="872" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">14 VMs · 802.1Q VLAN Segmentation · Dual Hypervisor · Zero-Trust Ingress</text>
 
   <!-- Column Headers -->
-  <text x="24" y="61" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#6E7681">01 / PERIMETER</text>
-  <text x="240" y="61" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#6E7681">02 / HYPERVISOR CORE</text>
-  <text x="484" y="61" class="mono" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#6E7681">03 / SEGMENTED WORKLOAD ZONES</text>
+  <text x="24" y="62" class="mono" font-size="9.6" font-weight="600" letter-spacing="0.8" fill="#38BDF8">01 / PERIMETER</text>
+  <text x="240" y="62" class="mono" font-size="9.6" font-weight="600" letter-spacing="0.8" fill="#38BDF8">02 / HYPERVISOR CORE</text>
+  <text x="484" y="62" class="mono" font-size="9.6" font-weight="600" letter-spacing="0.8" fill="#38BDF8">03 / SEGMENTED WORKLOAD ZONES</text>
 
   <!-- COL 1: Cloudflare Tunnel -->
-  <rect x="24" y="72" width="174" height="72" rx="6" fill="#161B22" stroke="#30363D"/>
-  <text x="38" y="94" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Cloudflare Zero Trust</text>
-  <text x="38" y="112" class="mono" font-size="10" fill="#8B949E">cloudflared · WAF · DNSSEC</text>
-  <text x="38" y="131" class="mono" font-size="9.5" fill="#2DD4BF">Zero open WAN ports</text>
+  <rect x="24" y="73" width="174" height="72" rx="7" fill="#152138" stroke="#283B5E"/>
+  <text x="38" y="95" class="sans" font-size="12.5" font-weight="600" fill="#F8FAFC">Cloudflare Zero Trust</text>
+  <text x="38" y="113" class="mono" font-size="10" fill="#CBD5E1">cloudflared · WAF · DNSSEC</text>
+  <text x="38" y="132" class="mono" font-size="9.6" fill="#2DD4BF">Zero open WAN ports</text>
 
-  <!-- Connector CF -> pfSense (base wire + subtle live flow) -->
-  <path d="M 111 144 V 167" stroke="#213A3B" stroke-width="1.3" marker-end="url(#arrAccent)"/>
-  <path d="M 111 144 V 165" stroke="#2DD4BF" stroke-width="1.4" stroke-linecap="round" class="flowTeal"/>
+  <!-- Connector CF -> pfSense -->
+  <path d="M 111 145 V 168" stroke="#1E3A42" stroke-width="1.4" marker-end="url(#arrTeal)"/>
+  <path d="M 111 145 V 166" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round" class="flowTeal"/>
 
   <!-- COL 1: pfSense -->
-  <rect x="24" y="170" width="174" height="82" rx="6" fill="#161B22" stroke="#30363D"/>
-  <text x="38" y="192" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">pfSense Firewall</text>
-  <text x="38" y="210" class="mono" font-size="10" fill="#8B949E">Suricata IDS / IPS</text>
-  <text x="38" y="226" class="mono" font-size="10" fill="#8B949E">WireGuard &amp; OpenVPN</text>
-  <text x="38" y="242" class="mono" font-size="9.5" fill="#6E7681">Inter-VLAN ACL enforcement</text>
+  <rect x="24" y="171" width="174" height="82" rx="7" fill="#152138" stroke="#283B5E"/>
+  <text x="38" y="193" class="sans" font-size="12.5" font-weight="600" fill="#F8FAFC">pfSense Firewall</text>
+  <text x="38" y="211" class="mono" font-size="10" fill="#CBD5E1">Suricata IDS / IPS</text>
+  <text x="38" y="227" class="mono" font-size="10" fill="#CBD5E1">WireGuard &amp; OpenVPN</text>
+  <text x="38" y="243" class="mono" font-size="9.5" fill="#94A3B8">Inter-VLAN ACL enforcement</text>
 
-  <!-- Orthogonal Connector Col 1 -> Col 2 (base wire + subtle live flow) -->
-  <path d="M 198 211 H 219 V 162 H 237" stroke="#30363D" stroke-width="1.3" fill="none" marker-end="url(#arrAccent)"/>
-  <path d="M 198 211 H 219 V 162 H 235" stroke="#2DD4BF" stroke-width="1.4" stroke-linecap="round" fill="none" class="flowTeal"/>
+  <!-- Orthogonal Connector Col 1 -> Col 2 -->
+  <path d="M 198 212 H 219 V 163 H 237" stroke="#233754" stroke-width="1.4" fill="none" marker-end="url(#arrTeal)"/>
+  <path d="M 198 212 H 219 V 163 H 235" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round" fill="none" class="flowTeal"/>
 
   <!-- COL 2: Hypervisor Enclosure -->
-  <rect x="240" y="72" width="192" height="180" rx="6" fill="#0D1117" stroke="#30363D" stroke-dasharray="4 3"/>
+  <rect x="240" y="73" width="192" height="180" rx="8" fill="#0E1728" stroke="#293C60" stroke-dasharray="4 3"/>
 
   <!-- ESXi -->
-  <rect x="252" y="84" width="168" height="64" rx="5" fill="#161B22" stroke="#30363D"/>
-  <text x="266" y="106" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">VMware ESXi 8.0</text>
-  <text x="266" y="124" class="mono" font-size="10" fill="#8B949E">Windows Server AD / GPO</text>
-  <text x="266" y="139" class="mono" font-size="9.5" fill="#6E7681">WSUS · Veeam DR Proxy</text>
+  <rect x="252" y="85" width="168" height="64" rx="6" fill="#16233B" stroke="#2B4066"/>
+  <text x="266" y="107" class="sans" font-size="12.5" font-weight="600" fill="#F8FAFC">VMware ESXi 8.0</text>
+  <text x="266" y="125" class="mono" font-size="10" fill="#CBD5E1">Windows Server AD / GPO</text>
+  <text x="266" y="140" class="mono" font-size="9.5" fill="#94A3B8">WSUS · Veeam DR Proxy</text>
 
   <!-- Proxmox -->
-  <rect x="252" y="158" width="168" height="64" rx="5" fill="#161B22" stroke="#30363D"/>
-  <text x="266" y="180" class="sans" font-size="12.5" font-weight="600" fill="#F0F6FC">Proxmox VE</text>
-  <text x="266" y="198" class="mono" font-size="10" fill="#8B949E">Wazuh SIEM · Docker</text>
-  <text x="266" y="213" class="mono" font-size="9.5" fill="#6E7681">Terraform &amp; Ansible Hosts</text>
+  <rect x="252" y="159" width="168" height="64" rx="6" fill="#16233B" stroke="#2B4066"/>
+  <text x="266" y="181" class="sans" font-size="12.5" font-weight="600" fill="#F8FAFC">Proxmox VE</text>
+  <text x="266" y="199" class="mono" font-size="10" fill="#CBD5E1">Wazuh SIEM · Docker</text>
+  <text x="266" y="214" class="mono" font-size="9.5" fill="#94A3B8">Terraform &amp; Ansible Hosts</text>
 
   <!-- Trunk Label inside Enclosure -->
-  <text x="336" y="241" text-anchor="middle" class="mono" font-size="9.5" fill="#8B949E">802.1Q Trunk · 14 Active VMs</text>
+  <text x="336" y="242" text-anchor="middle" class="mono" font-size="9.6" fill="#38BDF8">802.1Q Trunk · 14 Active VMs</text>
 
-  <!-- Orthogonal 3-Branch Trunk Col 2 -> Col 3 (base wires + subtle live flow) -->
-  <path d="M 432 162 H 458 V 98 H 481" stroke="#30363D" stroke-width="1.3" fill="none" marker-end="url(#arrAccent)"/>
-  <path d="M 432 162 H 458 V 98 H 479" stroke="#2DD4BF" stroke-width="1.4" stroke-linecap="round" fill="none" class="flowTeal"/>
+  <!-- Orthogonal 3-Branch Trunk Col 2 -> Col 3 -->
+  <path d="M 432 163 H 458 V 99 H 481" stroke="#233754" stroke-width="1.4" fill="none" marker-end="url(#arrTeal)"/>
+  <path d="M 432 163 H 458 V 99 H 479" stroke="#2DD4BF" stroke-width="1.5" stroke-linecap="round" fill="none" class="flowTeal"/>
 
-  <path d="M 432 162 H 481" stroke="#30363D" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
-  <path d="M 432 162 H 479" stroke="#8B949E" stroke-width="1.3" stroke-linecap="round" fill="none" class="flowMuted"/>
+  <path d="M 432 163 H 481" stroke="#233754" stroke-width="1.4" fill="none" marker-end="url(#arrSky)"/>
+  <path d="M 432 163 H 479" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" fill="none" class="flowSky"/>
 
-  <path d="M 432 162 H 458 V 226 H 481" stroke="#30363D" stroke-width="1.3" fill="none" marker-end="url(#arr)"/>
-  <path d="M 432 162 H 458 V 226 H 479" stroke="#8B949E" stroke-width="1.3" stroke-linecap="round" fill="none" class="flowMuted"/>
+  <path d="M 432 163 H 458 V 227 H 481" stroke="#233754" stroke-width="1.4" fill="none" marker-end="url(#arrSky)"/>
+  <path d="M 432 163 H 458 V 227 H 479" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" fill="none" class="flowSky"/>
 
   <!-- COL 3: Zone A (SOC / VLAN 30) -->
-  <rect x="484" y="72" width="388" height="52" rx="6" fill="#161B22" stroke="#30363D"/>
-  <rect x="496" y="86" width="58" height="24" rx="4" fill="#122326" stroke="#2DD4BF" stroke-opacity="0.45"/>
-  <text x="525" y="101.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="600" fill="#2DD4BF">VLAN 30</text>
-  <text x="566" y="94" class="sans" font-size="12" font-weight="600" fill="#F0F6FC">SOC, SIEM &amp; Observability</text>
-  <text x="566" y="112" class="mono" font-size="10" fill="#8B949E">Wazuh + Elastic Stack · Prometheus · Grafana · Syslog</text>
+  <rect x="484" y="73" width="388" height="52" rx="7" fill="#152138" stroke="#283B5E"/>
+  <rect x="496" y="87" width="58" height="24" rx="4" fill="#102C33" stroke="#2DD4BF" stroke-opacity="0.55"/>
+  <text x="525" y="102.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="600" fill="#2DD4BF">VLAN 30</text>
+  <text x="566" y="95" class="sans" font-size="12.2" font-weight="600" fill="#F8FAFC">SOC, SIEM &amp; Observability</text>
+  <text x="566" y="113" class="mono" font-size="10" fill="#CBD5E1">Wazuh + Elastic Stack · Prometheus · Grafana · Syslog</text>
 
   <!-- COL 3: Zone B (Enterprise & IaC / VLAN 20) -->
-  <rect x="484" y="136" width="388" height="52" rx="6" fill="#161B22" stroke="#30363D"/>
-  <rect x="496" y="150" width="58" height="24" rx="4" fill="#21262D" stroke="#30363D"/>
-  <text x="525" y="165.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="600" fill="#C9D1D9">VLAN 20</text>
-  <text x="566" y="158" class="sans" font-size="12" font-weight="600" fill="#F0F6FC">Identity, Automation &amp; Containers</text>
-  <text x="566" y="176" class="mono" font-size="10" fill="#8B949E">Windows AD / GPO / WSUS · Ansible · Terraform · Docker</text>
+  <rect x="484" y="137" width="388" height="52" rx="7" fill="#152138" stroke="#283B5E"/>
+  <rect x="496" y="151" width="58" height="24" rx="4" fill="#11263F" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="525" y="166.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="600" fill="#38BDF8">VLAN 20</text>
+  <text x="566" y="159" class="sans" font-size="12.2" font-weight="600" fill="#F8FAFC">Identity, Automation &amp; Containers</text>
+  <text x="566" y="177" class="mono" font-size="10" fill="#CBD5E1">Windows AD / GPO / WSUS · Ansible · Terraform · Docker</text>
 
   <!-- COL 3: Zone C (NetDevOps Lab / VLAN 40) -->
-  <rect x="484" y="200" width="388" height="52" rx="6" fill="#161B22" stroke="#30363D"/>
-  <rect x="496" y="214" width="58" height="24" rx="4" fill="#21262D" stroke="#30363D"/>
-  <text x="525" y="229.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="600" fill="#C9D1D9">VLAN 40</text>
-  <text x="566" y="222" class="sans" font-size="12" font-weight="600" fill="#F0F6FC">NetDevOps &amp; Routing Lab</text>
-  <text x="566" y="240" class="mono" font-size="10" fill="#8B949E">EVE-NG (CCNP · OSPF / BGP / IPsec) · Python Netmiko</text>
+  <rect x="484" y="201" width="388" height="52" rx="7" fill="#152138" stroke="#283B5E"/>
+  <rect x="496" y="215" width="58" height="24" rx="4" fill="#11263F" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="525" y="230.5" text-anchor="middle" class="mono" font-size="9.8" font-weight="600" fill="#38BDF8">VLAN 40</text>
+  <text x="566" y="223" class="sans" font-size="12.2" font-weight="600" fill="#F8FAFC">NetDevOps &amp; Routing Lab</text>
+  <text x="566" y="241" class="mono" font-size="10" fill="#CBD5E1">EVE-NG (CCNP · OSPF / BGP / IPsec) · Python Netmiko</text>
 
   <!-- Bottom Footer Strip -->
-  <line x1="1" y1="268" x2="895" y2="268" stroke="#21262D" stroke-width="1"/>
-  <text x="24" y="289" class="mono" font-size="10" fill="#6E7681">VLAN 10 (OOB Mgmt): Isolated hypervisor &amp; firewall management plane</text>
-  <text x="872" y="289" text-anchor="end" class="mono" font-size="10" fill="#8B949E">DR: Veeam Immutable Hardened Repo</text>
+  <line x1="1" y1="271" x2="895" y2="271" stroke="#22324F" stroke-width="1"/>
+  <text x="24" y="292" class="mono" font-size="10" fill="#94A3B8">VLAN 10 (OOB Mgmt): Isolated hypervisor &amp; firewall management plane</text>
+  <text x="872" y="292" text-anchor="end" class="mono" font-size="10" fill="#2DD4BF">DR: Veeam Immutable Hardened Repo</text>
 </svg>

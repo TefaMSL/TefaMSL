@@ -1,16 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="385" height="172" viewBox="0 0 385 172" fill="none" role="img" aria-label="Languages">
   <title>Languages</title>
   <style>
-    .title { font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; }
-    .lang-name { font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #C9D1D9; }
-    .lang-pct { font: 400 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #8B949E; }
+    .title { font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #38BDF8; }
+    .lang-name { font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E2E8F0; }
+    .lang-pct { font: 400 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #94A3B8; }
   </style>
   <defs>
+    <linearGradient id="langBg" x1="0" y1="0" x2="385" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#132036"/>
+    </linearGradient>
     <clipPath id="bar-clip">
       <rect x="0" y="0" width="337" height="7" rx="3.5" ry="3.5"/>
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="384" height="171" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="384" height="171" rx="10" fill="url(#langBg)" stroke="#243452"/>
   <text x="24" y="31" class="title">Languages</text>
   <g transform="translate(24, 48)" clip-path="url(#bar-clip)">
     <rect x="0.00" y="0" width="148.79" height="7" fill="#f1e05a"/><rect x="148.79" y="0" width="67.69" height="7" fill="#e34c26"/><rect x="216.48" y="0" width="48.10" height="7" fill="#663399"/><rect x="264.58" y="0" width="27.25" height="7" fill="#3572A5"/><rect x="291.83" y="0" width="18.63" height="7" fill="#89e051"/><rect x="310.46" y="0" width="14.79" height="7" fill="#012456"/><rect x="325.25" y="0" width="7.77" height="7" fill="#844FBA"/><rect x="333.01" y="0" width="3.99" height="7" fill="#384d54"/>

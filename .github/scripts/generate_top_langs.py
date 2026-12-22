@@ -138,16 +138,20 @@ def render_svg(langs: list[tuple[str, float]]) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" role="img" aria-label="Languages">
   <title>Languages</title>
   <style>
-    .title {{ font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; }}
-    .lang-name {{ font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #C9D1D9; }}
-    .lang-pct {{ font: 400 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #8B949E; }}
+    .title {{ font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #38BDF8; }}
+    .lang-name {{ font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E2E8F0; }}
+    .lang-pct {{ font: 400 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #94A3B8; }}
   </style>
   <defs>
+    <linearGradient id="langBg" x1="0" y1="0" x2="{width}" y2="{height}" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#132036"/>
+    </linearGradient>
     <clipPath id="bar-clip">
       <rect x="0" y="0" width="{bar_w}" height="{bar_h}" rx="3.5" ry="3.5"/>
     </clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="#161B22" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="10" fill="url(#langBg)" stroke="#243452"/>
   <text x="24" y="31" class="title">Languages</text>
   <g transform="translate({bar_x}, {bar_y})" clip-path="url(#bar-clip)">
     {''.join(segments)}

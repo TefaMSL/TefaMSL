@@ -1,8 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="896" height="202" viewBox="0 0 896 202" fill="none" role="img" aria-label="Mohamed Sayid Lotfy — Infrastructure &amp; Security Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="896" height="206" viewBox="0 0 896 206" fill="none" role="img" aria-label="Mohamed Sayid Lotfy — Infrastructure &amp; Security Engineer">
   <title>Mohamed Sayid Lotfy — Infrastructure &amp; Security Engineer (CCNA)</title>
   <defs>
+    <linearGradient id="hdrBg" x1="0" y1="0" x2="896" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#101B2E"/>
+      <stop offset="100%" stop-color="#0D1626"/>
+    </linearGradient>
+    <radialGradient id="washLeft" cx="14%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="washRight" cx="88%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="896" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.15"/>
+      <stop offset="35%" stop-color="#2DD4BF" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.15"/>
+    </linearGradient>
     <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.9" fill="#30363D" fill-opacity="0.45"/>
+      <circle cx="1.5" cy="1.5" r="0.95" fill="#38BDF8" fill-opacity="0.16"/>
     </pattern>
   </defs>
 
@@ -11,43 +30,46 @@
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
   </style>
 
-  <!-- Native GitHub dark card frame -->
-  <rect x="0.5" y="0.5" width="895" height="201" rx="8" fill="#0D1117" stroke="#30363D"/>
-  <rect x="1" y="1" width="894" height="123" rx="7" fill="url(#dotGrid)"/>
+  <!-- Midnight-Slate Frame -->
+  <rect x="0.5" y="0.5" width="895" height="205" rx="10" fill="url(#hdrBg)" stroke="#243452"/>
+  <rect x="1" y="1" width="894" height="126" rx="9" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="894" height="126" rx="9" fill="url(#washLeft)"/>
+  <rect x="1" y="1" width="894" height="126" rx="9" fill="url(#washRight)"/>
+  <rect x="24" y="0.5" width="848" height="1.8" rx="0.9" fill="url(#accentBar)"/>
 
   <!-- Top Eyebrow & Metadata -->
-  <circle cx="36" cy="30" r="3.2" fill="#2DD4BF"/>
-  <text x="47" y="33.5" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#8B949E">INFRASTRUCTURE · NETWORK SECURITY · DEVOPS</text>
-  <text x="864" y="33.5" text-anchor="end" class="mono" font-size="10.5" fill="#6E7681">CCNA (CSCO15040282) · Cairo, EG · Remote Worldwide</text>
+  <circle cx="36" cy="31" r="3.4" fill="#2DD4BF"/>
+  <text x="48" y="34.5" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.9" fill="#2DD4BF">INFRASTRUCTURE · NETWORK SECURITY · DEVOPS</text>
+  <text x="864" y="34.5" text-anchor="end" class="mono" font-size="10.5" fill="#94A3B8">CCNA (CSCO15040282) · Cairo, EG · Remote Worldwide</text>
 
   <!-- Primary Identity -->
-  <text x="32" y="74" class="sans" font-size="29" font-weight="700" letter-spacing="-0.5" fill="#F0F6FC">Mohamed Sayid Lotfy</text>
-  <text x="32" y="100" class="sans" font-size="13.8" font-weight="400" fill="#8B949E">IT Operations Manager &amp; Infrastructure/Security Engineer — multi-site networks, firewalls, AD hardening, and automation.</text>
+  <text x="32" y="75" class="sans" font-size="30" font-weight="700" letter-spacing="-0.5" fill="#F8FAFC">Mohamed Sayid Lotfy</text>
+  <text x="32" y="102" class="sans" font-size="14" font-weight="400" fill="#CBD5E1">IT Operations Manager &amp; Infrastructure/Security Engineer — multi-site networks, firewalls, AD hardening, and automation.</text>
 
-  <!-- Elevated Metrics Strip -->
-  <path d="M 1 124 H 895 V 194 Q 895 201 888 201 H 8 Q 1 201 1 194 Z" fill="#161B22"/>
-  <line x1="1" y1="124" x2="895" y2="124" stroke="#21262D" stroke-width="1"/>
-  <line x1="224" y1="124" x2="224" y2="201" stroke="#21262D" stroke-width="1"/>
-  <line x1="448" y1="124" x2="448" y2="201" stroke="#21262D" stroke-width="1"/>
-  <line x1="672" y1="124" x2="672" y2="201" stroke="#21262D" stroke-width="1"/>
+  <!-- Elevated Slate Metrics Strip -->
+  <path d="M 1 127 H 895 V 196 Q 895 205 886 205 H 10 Q 1 205 1 196 Z" fill="#131E33"/>
+  <line x1="1" y1="127" x2="895" y2="127" stroke="#22324F" stroke-width="1"/>
+  <line x1="224" y1="127" x2="224" y2="205" stroke="#22324F" stroke-width="1"/>
+  <line x1="448" y1="127" x2="448" y2="205" stroke="#22324F" stroke-width="1"/>
+  <line x1="672" y1="127" x2="672" y2="205" stroke="#22324F" stroke-width="1"/>
 
   <!-- Metric 1 -->
-  <text x="28" y="154" class="sans" font-size="21" font-weight="700" fill="#F0F6FC">90% <tspan fill="#2DD4BF" font-size="17">↓</tspan></text>
-  <text x="28" y="173" class="sans" font-size="11.5" font-weight="600" fill="#C9D1D9">Unauthorized access</text>
-  <text x="28" y="188" class="mono" font-size="9.8" fill="#6E7681">Hospital VLANs &amp; Fortinet ACLs</text>
+  <text x="28" y="157" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">90% <tspan fill="#2DD4BF" font-size="17">↓</tspan></text>
+  <text x="28" y="176" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Unauthorized access</text>
+  <text x="28" y="192" class="mono" font-size="9.8" fill="#94A3B8">Hospital VLANs &amp; Fortinet ACLs</text>
 
   <!-- Metric 2 -->
-  <text x="252" y="154" class="sans" font-size="21" font-weight="700" fill="#F0F6FC">200<tspan fill="#2DD4BF">+</tspan></text>
-  <text x="252" y="173" class="sans" font-size="11.5" font-weight="600" fill="#C9D1D9">Cisco devices automated</text>
-  <text x="252" y="188" class="mono" font-size="9.8" fill="#6E7681">Daily Netmiko &amp; Ansible backups</text>
+  <text x="252" y="157" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">200<tspan fill="#38BDF8">+</tspan></text>
+  <text x="252" y="176" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Cisco devices automated</text>
+  <text x="252" y="192" class="mono" font-size="9.8" fill="#94A3B8">Daily Netmiko &amp; Ansible backups</text>
 
   <!-- Metric 3 -->
-  <text x="476" y="154" class="sans" font-size="21" font-weight="700" fill="#F0F6FC">40% <tspan fill="#2DD4BF" font-size="16">→</tspan> 98%</text>
-  <text x="476" y="173" class="sans" font-size="11.5" font-weight="600" fill="#C9D1D9">Windows patch compliance</text>
-  <text x="476" y="188" class="mono" font-size="9.8" fill="#6E7681">AD, GPO, BitLocker &amp; WSUS</text>
+  <text x="476" y="157" class="sans" font-size="22" font-weight="700" fill="#F8FAFC">40% <tspan fill="#2DD4BF" font-size="16">→</tspan> 98%</text>
+  <text x="476" y="176" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Windows patch compliance</text>
+  <text x="476" y="192" class="mono" font-size="9.8" fill="#94A3B8">AD, GPO, BitLocker &amp; WSUS</text>
 
   <!-- Metric 4 -->
-  <text x="700" y="154" class="sans" font-size="21" font-weight="700" fill="#F0F6FC"><tspan fill="#2DD4BF">&lt;</tspan> 2h RTO</text>
-  <text x="700" y="173" class="sans" font-size="11.5" font-weight="600" fill="#C9D1D9">Multi-site Veeam DR</text>
-  <text x="700" y="188" class="mono" font-size="9.8" fill="#6E7681">5 sites · immutable hardened repo</text>
+  <text x="700" y="157" class="sans" font-size="22" font-weight="700" fill="#F8FAFC"><tspan fill="#38BDF8">&lt;</tspan> 2h RTO</text>
+  <text x="700" y="176" class="sans" font-size="11.5" font-weight="600" fill="#E2E8F0">Multi-site Veeam DR</text>
+  <text x="700" y="192" class="mono" font-size="9.8" fill="#94A3B8">5 sites · immutable hardened repo</text>
 </svg>

@@ -152,20 +152,30 @@ def compute_stats(days: dict[date, int]) -> dict:
 def render_svg(stats: dict) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="495" height="172" viewBox="0 0 495 172" fill="none" role="img" aria-label="GitHub Streak">
   <title>GitHub Contribution Streak</title>
+  <defs>
+    <linearGradient id="stkBg" x1="0" y1="0" x2="495" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#132036"/>
+    </linearGradient>
+    <mask id="ringGap">
+      <rect x="0" y="0" width="495" height="172" fill="white"/>
+      <circle cx="247.5" cy="29" r="15" fill="black"/>
+    </mask>
+  </defs>
   <style>
-    .num {{ font: 700 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; text-anchor: middle; }}
-    .num-cur {{ font: 700 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; text-anchor: middle; }}
-    .lbl {{ font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #8B949E; text-anchor: middle; }}
+    .num {{ font: 700 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; }}
+    .num-cur {{ font: 700 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; text-anchor: middle; }}
+    .lbl {{ font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #38BDF8; text-anchor: middle; }}
     .lbl-cur {{ font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #2DD4BF; text-anchor: middle; }}
-    .sub {{ font: 400 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #6E7681; text-anchor: middle; }}
+    .sub {{ font: 400 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #94A3B8; text-anchor: middle; }}
   </style>
 
-  <!-- Native GitHub Dark Card -->
-  <rect x="0.5" y="0.5" width="494" height="171" rx="8" fill="#161B22" stroke="#30363D"/>
+  <!-- Midnight-Slate Card -->
+  <rect x="0.5" y="0.5" width="494" height="171" rx="10" fill="url(#stkBg)" stroke="#243452"/>
 
   <!-- Column dividers -->
-  <line x1="165" y1="24" x2="165" y2="148" stroke="#21262D" stroke-width="1"/>
-  <line x1="330" y1="24" x2="330" y2="148" stroke="#21262D" stroke-width="1"/>
+  <line x1="165" y1="24" x2="165" y2="148" stroke="#22324F" stroke-width="1"/>
+  <line x1="330" y1="24" x2="330" y2="148" stroke="#22324F" stroke-width="1"/>
 
   <!-- Left: Total Contributions -->
   <text x="82.5" y="76" class="num">{stats['total']:,}</text>
@@ -173,12 +183,6 @@ def render_svg(stats: dict) -> str:
   <text x="82.5" y="128" class="sub">{stats['total_range']}</text>
 
   <!-- Center: Current Streak Ring (masked gap at top) + Flame -->
-  <defs>
-    <mask id="ringGap">
-      <rect x="0" y="0" width="495" height="172" fill="white"/>
-      <circle cx="247.5" cy="29" r="15" fill="black"/>
-    </mask>
-  </defs>
   <circle cx="247.5" cy="66" r="35" stroke="#2DD4BF" stroke-width="4" fill="none" mask="url(#ringGap)"/>
   <g transform="translate(235.5, 15) scale(1.0)">
     <path d="M13.5.67s.74 2.65.74 4.8c0 2.06-1.35 3.73-3.41 3.73-2.07 0-3.63-1.67-3.63-3.73l.03-.36C5.21 7.51 4 10.62 4 14c0 4.42 3.58 8 8 8s8-3.58 8-8C20 8.61 17.41 3.8 13.5.67zM11.71 19c-1.78 0-3.22-1.4-3.22-3.14 0-1.62 1.05-2.76 2.81-3.12 1.77-.36 3.6-1.21 4.62-2.58.39 1.29.59 2.65.59 4.04 0 2.65-2.15 4.8-4.8 4.8z"

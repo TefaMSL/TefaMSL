@@ -1,14 +1,14 @@
 <div align="center">
   <a href="https://tefamsl.github.io/Portfolio/">
-    <img src="./assets/header.svg?v=1" width="100%" alt="Mohamed Sayid Lotfy — Infrastructure &amp; Security Engineer (CCNA)" />
+    <img src="./assets/header.svg?v=2" width="100%" alt="Mohamed Sayid Lotfy — Infrastructure &amp; Security Engineer (CCNA)" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://tefamsl.github.io/Portfolio/">Portfolio</a> &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/mohamedelsayid">LinkedIn</a> &nbsp;&middot;&nbsp;
-  <a href="mailto:mohamed-sayid@outlook.com">mohamed-sayid@outlook.com</a> &nbsp;&middot;&nbsp;
-  <a href="https://www.linkedin.com/in/mohamedelsayid/details/certifications/">CCNA (CSCO15040282)</a>
+  <a href="https://tefamsl.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-131E33?style=flat-square&logo=googlechrome&logoColor=2DD4BF" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mohamedelsayid"><img src="https://img.shields.io/badge/LinkedIn-131E33?style=flat-square&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+  <a href="mailto:mohamed-sayid@outlook.com"><img src="https://img.shields.io/badge/Email-131E33?style=flat-square&logo=maildotru&logoColor=2DD4BF" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/mohamedelsayid/details/certifications/"><img src="https://img.shields.io/badge/CCNA_Verified-131E33?style=flat-square&logo=cisco&logoColor=38BDF8" alt="CCNA"/></a>
 </p>
 
 <br />
@@ -20,7 +20,7 @@ Infrastructure and security engineer with 5+ years of production experience acro
 ### Homelab Architecture
 
 <div align="center">
-  <img src="./assets/homelab-blueprint.svg?v=2" width="100%" alt="14-VM Homelab Topology: Cloudflare Zero Trust, pfSense Suricata, VMware ESXi 8.0, Proxmox VE, Wazuh SIEM, Active Directory, Ansible, Terraform, EVE-NG" />
+  <img src="./assets/homelab-blueprint.svg?v=3" width="100%" alt="14-VM Homelab Topology: Cloudflare Zero Trust, pfSense Suricata, VMware ESXi 8.0, Proxmox VE, Wazuh SIEM, Active Directory, Ansible, Terraform, EVE-NG" />
 </div>
 
 ---
@@ -71,8 +71,8 @@ Infrastructure and security engineer with 5+ years of production experience acro
 ### Activity
 
 <p align="center">
-  <img width="55.5%" src="./assets/streak.svg?v=5" alt="GitHub Contribution Streak" />
-  <img width="43.1%" src="./assets/top-langs.svg?v=3" alt="Languages" />
+  <img width="55.5%" src="./assets/streak.svg?v=6" alt="GitHub Contribution Streak" />
+  <img width="43.1%" src="./assets/top-langs.svg?v=4" alt="Languages" />
 </p>
 
 ---
