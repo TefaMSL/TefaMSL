@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="236" viewBox="0 0 900 236" fill="none" role="img" aria-label="Mohamed Sayid Lotfy - Infrastructure &amp; Security Engineer">
+  <title>Mohamed Sayid Lotfy — Infrastructure &amp; Security Engineer (CCNA) · DevOps</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="55%" stop-color="#131726"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="glowTeal" cx="18%" cy="25%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="84%" cy="65%" r="45%">
+      <stop offset="0%" stop-color="#70A5FD" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#70A5FD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="65%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#2DD4BF" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#70A5FD" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#BF91F3" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1E263D" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes radarSweep {
+      0% { stroke-dashoffset: 180; opacity: 0.9; }
+      100% { stroke-dashoffset: 0; opacity: 0.2; }
+    }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    .sweep { animation: radarSweep 4s linear infinite; }
+  </style>
+
+  <!-- Base container -->
+  <rect x="1" y="1" width="898" height="234" rx="12" fill="url(#bgGrad)" stroke="#262E45" stroke-width="1.2"/>
+  <rect x="2" y="2" width="896" height="232" rx="11" fill="url(#grid)"/>
+  <rect x="2" y="2" width="896" height="232" rx="11" fill="url(#glowTeal)"/>
+  <rect x="2" y="2" width="896" height="232" rx="11" fill="url(#glowBlue)"/>
+  <rect x="12" y="1" width="876" height="2" fill="url(#topLine)"/>
+
+  <!-- HUD Corner Accents -->
+  <path d="M 14 26 L 14 14 L 26 14" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 886 26 L 886 14 L 874 14" stroke="#70A5FD" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 14 210 L 14 222 L 26 222" stroke="#2DD4BF" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 886 210 L 886 222 L 874 222" stroke="#BF91F3" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Terminal Header Bar -->
+  <rect x="28" y="20" width="844" height="30" rx="6" fill="#111624" fill-opacity="0.9" stroke="#232B42" stroke-width="1"/>
+  <circle cx="44" cy="35" r="4.5" fill="#F87171"/>
+  <circle cx="59" cy="35" r="4.5" fill="#FBBF24"/>
+  <circle cx="74" cy="35" r="4.5" fill="#34D399"/>
+  <text x="92" y="39" class="mono" font-size="11.5" fill="#8B949E">tefamsl@noc-core:~$</text>
+  <text x="232" y="39" class="mono" font-size="11.5" fill="#2DD4BF">whoami --role="infra-security-devops"</text>
+
+  <!-- Live Status Pill -->
+  <rect x="648" y="25" width="214" height="20" rx="10" fill="#0F2928" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="662" cy="35" r="3.6" fill="#2DD4BF" class="pulse"/>
+  <text x="673" y="38.5" class="mono" font-size="10.2" font-weight="600" fill="#2DD4BF">ONLINE · OPEN TO CONSULTING</text>
+
+  <!-- Left Main Identity Block -->
+  <text x="36" y="96" class="sans" font-size="33" font-weight="800" letter-spacing="0.8" fill="url(#nameGrad)">MOHAMED SAYID LOTFY</text>
+  <text x="36" y="122" class="sans" font-size="14.5" font-weight="600" fill="#70A5FD">IT Operations Manager · Infrastructure &amp; Security Engineer (CCNA) · DevOps</text>
+  <text x="36" y="144" class="sans" font-size="12.5" fill="#94A3B8">5+ yrs securing multi-site networks, automating 200+ Cisco devices &amp; engineering resilient hybrid infrastructure.</text>
+
+  <!-- Capability Pills -->
+  <g class="mono" font-size="10.8" font-weight="600">
+    <rect x="36" y="166" width="122" height="26" rx="5" fill="#171E30" stroke="#2DD4BF" stroke-opacity="0.45"/>
+    <text x="97" y="183" text-anchor="middle" fill="#2DD4BF">FortiGate / pfSense</text>
+
+    <rect x="166" y="166" width="122" height="26" rx="5" fill="#171E30" stroke="#70A5FD" stroke-opacity="0.45"/>
+    <text x="227" y="183" text-anchor="middle" fill="#70A5FD">Windows AD &amp; DR</text>
+
+    <rect x="296" y="166" width="118" height="26" rx="5" fill="#171E30" stroke="#BF91F3" stroke-opacity="0.45"/>
+    <text x="355" y="183" text-anchor="middle" fill="#BF91F3">Python &amp; Ansible</text>
+
+    <rect x="422" y="166" width="106" height="26" rx="5" fill="#171E30" stroke="#34D399" stroke-opacity="0.45"/>
+    <text x="475" y="183" text-anchor="middle" fill="#34D399">Wazuh / SOC</text>
+
+    <rect x="536" y="166" width="104" height="26" rx="5" fill="#171E30" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="588" y="183" text-anchor="middle" fill="#38BDF8">IaC &amp; Docker</text>
+  </g>
+
+  <!-- Bottom Meta Line -->
+  <text x="36" y="213" class="mono" font-size="10.8" fill="#64748B">LOC: Egypt (Remote Worldwide: EG · CA · AR)  |  LAB: 14-VM ESXi/Proxmox  |  WEB: tefamsl.github.io/Portfolio</text>
+
+  <!-- Right NOC Telemetry Card -->
+  <rect x="668" y="64" width="204" height="148" rx="10" fill="#121725" fill-opacity="0.92" stroke="#2A334D" stroke-width="1"/>
+  <text x="770" y="83" text-anchor="middle" class="mono" font-size="9.8" font-weight="700" fill="#70A5FD" letter-spacing="1.2">NOC TELEMETRY</text>
+
+  <!-- Minimal Cyber Topology Radar -->
+  <circle cx="770" cy="134" r="38" stroke="#1E293B" stroke-width="1.2"/>
+  <circle cx="770" cy="134" r="25" stroke="#2DD4BF" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="770" cy="134" r="38" stroke="#2DD4BF" stroke-width="2" stroke-dasharray="36 204" class="sweep"/>
+  <!-- Connecting spokes -->
+  <line x1="770" y1="134" x2="737" y2="115" stroke="#70A5FD" stroke-opacity="0.55" stroke-width="1"/>
+  <line x1="770" y1="134" x2="803" y2="115" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1"/>
+  <line x1="770" y1="134" x2="737" y2="153" stroke="#BF91F3" stroke-opacity="0.55" stroke-width="1"/>
+  <line x1="770" y1="134" x2="803" y2="153" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/>
+  <!-- Nodes -->
+  <circle cx="737" cy="115" r="4" fill="#70A5FD"/>
+  <circle cx="803" cy="115" r="4" fill="#2DD4BF"/>
+  <circle cx="737" cy="153" r="4" fill="#BF91F3"/>
+  <circle cx="803" cy="153" r="4" fill="#34D399"/>
+  <circle cx="770" cy="134" r="8" fill="#0F2928" stroke="#2DD4BF" stroke-width="2"/>
+  <circle cx="770" cy="134" r="3" fill="#2DD4BF" class="pulse"/>
+
+  <!-- CCNA Credential Footer inside NOC Card -->
+  <rect x="684" y="182" width="172" height="20" rx="4" fill="#182235" stroke="#1BA0D7" stroke-opacity="0.55"/>
+  <text x="770" y="195.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#38BDF8">CCNA · CSCO15040282</text>
+</svg>

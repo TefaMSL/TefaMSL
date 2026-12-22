@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="118" viewBox="0 0 900 118" fill="none" role="img" aria-label="Production Impact Highlights">
+  <title>Production Impact Highlights</title>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .kpi { font-size: 27px; font-weight: 800; text-anchor: middle; }
+    .ttl { font-size: 12.5px; font-weight: 700; fill: #E6EDF3; text-anchor: middle; }
+    .sub { font-size: 10.5px; font-weight: 500; fill: #8B949E; text-anchor: middle; }
+  </style>
+
+  <!-- Card 1: 90% Incident Reduction -->
+  <g transform="translate(0, 2)">
+    <rect x="0" y="0" width="213" height="114" rx="10" fill="#1A1B27" stroke="#2A314A" stroke-width="1"/>
+    <rect x="16" y="0" width="181" height="3" rx="1.5" fill="#2DD4BF"/>
+    <text x="106.5" y="46" class="sans kpi" fill="#2DD4BF">90% ↓</text>
+    <text x="106.5" y="72" class="sans ttl">Unauthorized Access</text>
+    <text x="106.5" y="92" class="sans sub">Hospital VLANs &amp; Fortinet ACLs</text>
+  </g>
+
+  <!-- Card 2: 200+ Cisco Devices -->
+  <g transform="translate(229, 2)">
+    <rect x="0" y="0" width="213" height="114" rx="10" fill="#1A1B27" stroke="#2A314A" stroke-width="1"/>
+    <rect x="16" y="0" width="181" height="3" rx="1.5" fill="#70A5FD"/>
+    <text x="106.5" y="46" class="sans kpi" fill="#70A5FD">200+</text>
+    <text x="106.5" y="72" class="sans ttl">Cisco Devices Automated</text>
+    <text x="106.5" y="92" class="sans sub">Python Netmiko &amp; Ansible Backups</text>
+  </g>
+
+  <!-- Card 3: Patch Compliance -->
+  <g transform="translate(458, 2)">
+    <rect x="0" y="0" width="213" height="114" rx="10" fill="#1A1B27" stroke="#2A314A" stroke-width="1"/>
+    <rect x="16" y="0" width="181" height="3" rx="1.5" fill="#BF91F3"/>
+    <text x="106.5" y="46" class="sans kpi" fill="#BF91F3">40% → 98%</text>
+    <text x="106.5" y="72" class="sans ttl">Patch Compliance</text>
+    <text x="106.5" y="92" class="sans sub">Windows Server, GPO &amp; BitLocker</text>
+  </g>
+
+  <!-- Card 4: Veeam DR RTO -->
+  <g transform="translate(687, 2)">
+    <rect x="0" y="0" width="213" height="114" rx="10" fill="#1A1B27" stroke="#2A314A" stroke-width="1"/>
+    <rect x="16" y="0" width="181" height="3" rx="1.5" fill="#34D399"/>
+    <text x="106.5" y="46" class="sans kpi" fill="#34D399">RTO &lt; 2h</text>
+    <text x="106.5" y="72" class="sans ttl">Multi-Site Veeam DR</text>
+    <text x="106.5" y="92" class="sans sub">5 Sites · Immutable Hardened Repo</text>
+  </g>
+</svg>
