@@ -26,12 +26,22 @@ jobs:
           python3 .github/scripts/generate_top_langs.py
           python3 .github/scripts/generate_streak.py
 
-      - name: Commit updated SVGs
+      - name: Bust Camo cache & commit updated SVGs
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/top-langs.svg assets/streak.svg
-          if ! git diff --cached --quiet; then
+          if ! git diff --quiet assets/top-langs.svg assets/streak.svg; then
+            python3 - <<'PY'
+          import re, time
+          ts = str(int(time.time()))
+          with open("README.md", "r", encoding="utf-8") as f:
+              text = f.read()
+          text = re.sub(r'(\./assets/streak\.svg)(?:\?v=[^"\s]+)?', rf'\1?v={ts}', text)
+          text = re.sub(r'(\./assets/top-langs\.svg)(?:\?v=[^"\s]+)?', rf'\1?v={ts}', text)
+          with open("README.md", "w", encoding="utf-8") as f:
+              f.write(text)
+          PY
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add assets/top-langs.svg assets/streak.svg README.md
             git commit -m "chore: update profile stats SVGs"
             git push
           fi
