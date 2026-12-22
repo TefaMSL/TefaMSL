@@ -20,7 +20,7 @@ Infrastructure and security engineer with 5+ years of production experience acro
 ### Homelab Architecture
 
 <div align="center">
-  <img src="./assets/homelab-blueprint.svg?v=1" width="100%" alt="14-VM Homelab Topology: Cloudflare Zero Trust, pfSense Suricata, VMware ESXi 8.0, Proxmox VE, Wazuh SIEM, Active Directory, Ansible, Terraform, EVE-NG" />
+  <img src="./assets/homelab-blueprint.svg?v=2" width="100%" alt="14-VM Homelab Topology: Cloudflare Zero Trust, pfSense Suricata, VMware ESXi 8.0, Proxmox VE, Wazuh SIEM, Active Directory, Ansible, Terraform, EVE-NG" />
 </div>
 
 ---
