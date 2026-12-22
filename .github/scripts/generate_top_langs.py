@@ -97,12 +97,12 @@ def fetch_languages() -> list[tuple[str, float]]:
 
 
 def render_svg(langs: list[tuple[str, float]]) -> str:
-    width = 360
-    height = 165
+    width = 385
+    height = 172
     bar_x = 24
     bar_y = 48
     bar_w = width - 48
-    bar_h = 9
+    bar_h = 7
 
     # Build stacked progress bar segments
     segments = []
@@ -117,9 +117,9 @@ def render_svg(langs: list[tuple[str, float]]) -> str:
 
     # Build 2-column compact legend (up to 4 rows x 2 cols = 8 langs)
     legend_items = []
-    col_x = [24, 192]
-    start_y = 78
-    row_h = 21
+    col_x = [24, 204]
+    start_y = 80
+    row_h = 22
     for i, (lang, pct) in enumerate(langs):
         col = i % 2
         row = i // 2
@@ -129,26 +129,26 @@ def render_svg(langs: list[tuple[str, float]]) -> str:
         safe_lang = html.escape(lang)
         legend_items.append(
             f'<g transform="translate({x}, {y})">'
-            f'<circle cx="5" cy="-4" r="4.5" fill="{color}"/>'
-            f'<text x="16" y="0" class="lang-name">{safe_lang} '
+            f'<circle cx="4.5" cy="-4" r="4" fill="{color}"/>'
+            f'<text x="15" y="0" class="lang-name">{safe_lang} '
             f'<tspan class="lang-pct">{pct:.1f}%</tspan></text>'
             f"</g>"
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" role="img" aria-label="Most Used Languages">
-  <title>Most Used Languages</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" fill="none" role="img" aria-label="Languages">
+  <title>Languages</title>
   <style>
-    .title {{ font: 600 16px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }}
-    .lang-name {{ font: 500 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #c0caf5; }}
-    .lang-pct {{ font: 400 11.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }}
+    .title {{ font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F0F6FC; }}
+    .lang-name {{ font: 500 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #C9D1D9; }}
+    .lang-pct {{ font: 400 10.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #8B949E; }}
   </style>
   <defs>
     <clipPath id="bar-clip">
-      <rect x="0" y="0" width="{bar_w}" height="{bar_h}" rx="4.5" ry="4.5"/>
+      <rect x="0" y="0" width="{bar_w}" height="{bar_h}" rx="3.5" ry="3.5"/>
     </clipPath>
   </defs>
-  <rect x="0" y="0" width="{width}" height="{height}" rx="6" fill="#1a1b27"/>
-  <text x="24" y="32" class="title">Most Used Languages</text>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="#161B22" stroke="#30363D"/>
+  <text x="24" y="31" class="title">Languages</text>
   <g transform="translate({bar_x}, {bar_y})" clip-path="url(#bar-clip)">
     {''.join(segments)}
   </g>
