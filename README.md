@@ -73,8 +73,8 @@ Infrastructure and security engineer with 5+ years of production experience acro
 ### Activity
 
 <p align="center">
-  <img width="55.5%" src="./assets/streak.svg?v=1798347237" alt="GitHub Contribution Streak" />
-  <img width="43.1%" src="./assets/top-langs.svg?v=1798347237" alt="Languages" />
+  <img width="55.5%" src="./assets/streak.svg?v=1798368527" alt="GitHub Contribution Streak" />
+  <img width="43.1%" src="./assets/top-langs.svg?v=1798368527" alt="Languages" />
 </p>
 
 ---
