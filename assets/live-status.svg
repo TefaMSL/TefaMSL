@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="172" viewBox="0 0 495 172" fill="none" role="img" aria-label="Live Production Status">
+  <title>Live Production Status</title>
+  <defs>
+    <linearGradient id="stBg" x1="0" y1="0" x2="495" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#132036"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #38BDF8; }
+    .pill { font: 600 9.5px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .name { font: 600 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F8FAFC; }
+    .host { font: 400 10px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #94A3B8; }
+    .stat { font: 500 10px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .foot { font: 400 9px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #64748B; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="494" height="171" rx="10" fill="url(#stBg)" stroke="#243452"/>
+  <text x="24" y="27" class="title">Live Production Status</text>
+
+  <rect x="355" y="13" width="116" height="20" rx="10" fill="#102C33" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <text x="413" y="26.2" text-anchor="middle" class="pill" fill="#2DD4BF">5/5 OPERATIONAL</text>
+
+  <line x1="20" y1="39" x2="475" y2="39" stroke="#22324F" stroke-width="1"/>
+
+  <circle cx="26" cy="54.5" r="3.2" fill="#2DD4BF"/>
+  <text x="38" y="58" class="name">ClaraMed</text>
+  <text x="166" y="58" class="host">Cloudflare Workers</text>
+  <text x="471" y="58" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 873ms</text>
+  <circle cx="26" cy="75.5" r="3.2" fill="#2DD4BF"/>
+  <text x="38" y="79" class="name">VIION Group</text>
+  <text x="166" y="79" class="host">Cloudflare Workers</text>
+  <text x="471" y="79" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 755ms</text>
+  <circle cx="26" cy="96.5" r="3.2" fill="#2DD4BF"/>
+  <text x="38" y="100" class="name">Naseej ERP</text>
+  <text x="166" y="100" class="host">Vercel</text>
+  <text x="471" y="100" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 755ms</text>
+  <circle cx="26" cy="117.5" r="3.2" fill="#2DD4BF"/>
+  <text x="38" y="121" class="name">Portfolio</text>
+  <text x="166" y="121" class="host">GitHub Pages</text>
+  <text x="471" y="121" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 416ms</text>
+  <circle cx="26" cy="138.5" r="3.2" fill="#2DD4BF"/>
+  <text x="38" y="142" class="name">Web Templates</text>
+  <text x="166" y="142" class="host">GitHub Pages</text>
+  <text x="471" y="142" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 337ms</text>
+
+  <text x="24" y="161" class="foot">Automated HTTP probe · Last checked Dec 27 · 15:59 UTC</text>
+</svg>

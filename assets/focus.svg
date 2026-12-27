@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="385" height="172" viewBox="0 0 385 172" fill="none" role="img" aria-label="Engineering Focus">
+  <title>Engineering Focus</title>
+  <defs>
+    <linearGradient id="fcBg" x1="0" y1="0" x2="385" y2="172" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E1729"/>
+      <stop offset="100%" stop-color="#132036"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 600 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #38BDF8; }
+    .meta { font: 400 10px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #94A3B8; }
+    .dom { font: 500 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E2E8F0; }
+    .pct { font: 400 10px ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; fill: #94A3B8; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="384" height="171" rx="10" fill="url(#fcBg)" stroke="#243452"/>
+  <text x="24" y="27" class="title">Engineering Focus</text>
+  <text x="361" y="27" text-anchor="end" class="meta">18 public repos</text>
+  <line x1="20" y1="38" x2="365" y2="38" stroke="#22324F" stroke-width="1"/>
+
+  <text x="24" y="55" class="dom">Infrastructure &amp; DevOps</text>
+  <text x="361" y="55" text-anchor="end" class="pct">33% · 6 repos</text>
+  <rect x="24" y="61" width="337" height="6" rx="3" fill="#1B2A44"/>
+  <rect x="24" y="61" width="112.3" height="6" rx="3" fill="#38BDF8"/>
+  <text x="24" y="83" class="dom">Web &amp; SaaS Products</text>
+  <text x="361" y="83" text-anchor="end" class="pct">33% · 6 repos</text>
+  <rect x="24" y="89" width="337" height="6" rx="3" fill="#1B2A44"/>
+  <rect x="24" y="89" width="112.3" height="6" rx="3" fill="#818CF8"/>
+  <text x="24" y="111" class="dom">Security, SOC &amp; DFIR</text>
+  <text x="361" y="111" text-anchor="end" class="pct">28% · 5 repos</text>
+  <rect x="24" y="117" width="337" height="6" rx="3" fill="#1B2A44"/>
+  <rect x="24" y="117" width="93.6" height="6" rx="3" fill="#2DD4BF"/>
+  <text x="24" y="139" class="dom">Networking &amp; NetDevOps</text>
+  <text x="361" y="139" text-anchor="end" class="pct">6% · 1 repo</text>
+  <rect x="24" y="145" width="337" height="6" rx="3" fill="#1B2A44"/>
+  <rect x="24" y="145" width="18.7" height="6" rx="3" fill="#60A5FA"/>
+</svg>

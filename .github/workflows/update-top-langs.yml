@@ -18,28 +18,32 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate Top Languages SVG
+      - name: Generate Profile Telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USERNAME: TefaMSL
         run: |
           python3 .github/scripts/generate_top_langs.py
+          python3 .github/scripts/generate_live_status.py
+          python3 .github/scripts/generate_overview.py
+          python3 .github/scripts/generate_focus.py
 
-      - name: Bust Camo cache & commit updated SVG
+      - name: Bust Camo cache & commit updated SVGs
         run: |
-          if ! git diff --quiet assets/top-langs.svg; then
+          if ! git diff --quiet assets/top-langs.svg assets/live-status.svg assets/overview.svg assets/focus.svg; then
             python3 - <<'PY'
           import re, time
           ts = str(int(time.time()))
           with open("README.md", "r", encoding="utf-8") as f:
               text = f.read()
-          text = re.sub(r'(\./assets/top-langs\.svg)(?:\?v=[^"\s]+)?', rf'\1?v={ts}', text)
+          for name in ("top-langs.svg", "live-status.svg", "overview.svg", "focus.svg"):
+              text = re.sub(rf'(\./assets/{re.escape(name)})(?:\?v=[^"\s]+)?', rf'\1?v={ts}', text)
           with open("README.md", "w", encoding="utf-8") as f:
               f.write(text)
           PY
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add assets/top-langs.svg README.md
-            git commit -m "chore: update top languages SVG"
+            git add assets/top-langs.svg assets/live-status.svg assets/overview.svg assets/focus.svg README.md
+            git commit -m "chore: update profile telemetry SVGs"
             git push
           fi
