@@ -24,7 +24,7 @@
   <line x1="24" y1="103" x2="471" y2="103" stroke="#22324F" stroke-width="1"/>
 
   <!-- Top-Left -->
-  <text x="28" y="72" class="num">324</text>
+  <text x="28" y="72" class="num">325</text>
   <text x="232" y="70" text-anchor="end" class="sub">All-time activity</text>
   <text x="28" y="90" class="lbl" fill="#2DD4BF">TOTAL CONTRIBUTIONS</text>
 
