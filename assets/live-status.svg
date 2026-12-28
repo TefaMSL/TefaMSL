@@ -26,23 +26,23 @@
   <circle cx="26" cy="54.5" r="3.2" fill="#2DD4BF"/>
   <text x="38" y="58" class="name">ClaraMed</text>
   <text x="166" y="58" class="host">Cloudflare Workers</text>
-  <text x="471" y="58" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 158ms</text>
+  <text x="471" y="58" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 330ms</text>
   <circle cx="26" cy="75.5" r="3.2" fill="#2DD4BF"/>
   <text x="38" y="79" class="name">VIION Group</text>
   <text x="166" y="79" class="host">Cloudflare Workers</text>
-  <text x="471" y="79" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 237ms</text>
+  <text x="471" y="79" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 297ms</text>
   <circle cx="26" cy="96.5" r="3.2" fill="#2DD4BF"/>
   <text x="38" y="100" class="name">Naseej ERP</text>
   <text x="166" y="100" class="host">Vercel</text>
-  <text x="471" y="100" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 200ms</text>
+  <text x="471" y="100" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 275ms</text>
   <circle cx="26" cy="117.5" r="3.2" fill="#2DD4BF"/>
   <text x="38" y="121" class="name">Portfolio</text>
   <text x="166" y="121" class="host">GitHub Pages</text>
-  <text x="471" y="121" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 68ms</text>
+  <text x="471" y="121" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 156ms</text>
   <circle cx="26" cy="138.5" r="3.2" fill="#2DD4BF"/>
   <text x="38" y="142" class="name">Web Templates</text>
   <text x="166" y="142" class="host">GitHub Pages</text>
-  <text x="471" y="142" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 54ms</text>
+  <text x="471" y="142" text-anchor="end" class="stat" fill="#2DD4BF">200 OK · 120ms</text>
 
-  <text x="24" y="161" class="foot">Automated HTTP probe · Last checked Dec 28 · 05:22 UTC</text>
+  <text x="24" y="161" class="foot">Automated HTTP probe · Last checked Dec 28 · 15:52 UTC</text>
 </svg>
