@@ -74,13 +74,13 @@ Infrastructure and security engineer with 5+ years of production experience acro
 ### Live Telemetry & Engineering Snapshot
 
 <p align="center">
-  <img width="55.5%" src="./assets/live-status.svg?v=1798867453" alt="Live Production Status" />
-  <img width="43.1%" src="./assets/top-langs.svg?v=1798867453" alt="Languages" />
+  <img width="55.5%" src="./assets/live-status.svg?v=1798881828" alt="Live Production Status" />
+  <img width="43.1%" src="./assets/top-langs.svg?v=1798881828" alt="Languages" />
 </p>
 
 <p align="center">
-  <img width="55.5%" src="./assets/overview.svg?v=1798867453" alt="Engineering Overview" />
-  <img width="43.1%" src="./assets/focus.svg?v=1798867453" alt="Engineering Focus" />
+  <img width="55.5%" src="./assets/overview.svg?v=1798881828" alt="Engineering Overview" />
+  <img width="43.1%" src="./assets/focus.svg?v=1798881828" alt="Engineering Focus" />
 </p>
 
 ---
